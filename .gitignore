@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Alembic cache
+*.pyc
+
+# Frontend
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
